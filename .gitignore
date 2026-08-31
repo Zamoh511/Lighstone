@@ -1,0 +1,8 @@
+bin/
+obj/
+*.db
+*.log
+.vs/
+
+# Ignore user secrets
+secrets.json
